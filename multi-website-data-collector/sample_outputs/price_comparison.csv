@@ -1,0 +1,3 @@
+﻿product_name,brand,number_of_sources,lowest_price_inr,highest_price_inr,price_difference_inr,cheapest_source,cheapest_product_url
+Wireless Headphones,Soundmax,3,1999.0,2199.0,200.0,Source 2 - Static HTML,https://example.org/headphones
+Mechanical Keyboard,Keypro,2,3499.0,3699.0,200.0,Source 3 - JavaScript HTML,https://example.net/keyboard

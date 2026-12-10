@@ -1,0 +1,7 @@
+﻿product_name,brand,price,product_url,source
+Wireless Headphones,Soundmax,2199.0,https://example.com/headphones,Source 1 - JSON API
+Usb-C Hub,Connectpro,1499.0,https://example.com/usb-hub,Source 1 - JSON API
+Wireless Headphones,Soundmax,1999.0,https://example.org/headphones,Source 2 - Static HTML
+Mechanical Keyboard,Keypro,3699.0,https://example.org/keyboard,Source 2 - Static HTML
+Wireless Headphones,Soundmax,2099.0,https://example.net/headphones,Source 3 - JavaScript HTML
+Mechanical Keyboard,Keypro,3499.0,https://example.net/keyboard,Source 3 - JavaScript HTML
