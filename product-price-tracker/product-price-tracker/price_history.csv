@@ -1,0 +1,4 @@
+product_id,name,price,availability,product_url,collected_at
+P001,Wireless Headphones,2499,In Stock,http://localhost:8000/products/wireless-headphones,2026-12-09T10:00:00+05:30
+P002,Mechanical Keyboard,3499,In Stock,http://localhost:8000/products/mechanical-keyboard,2026-12-09T10:00:00+05:30
+P003,USB Mouse,599,Out of Stock,http://localhost:8000/products/usb-mouse,2026-12-09T10:00:00+05:30
