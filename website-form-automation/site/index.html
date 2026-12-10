@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Local Course Registration</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 32px 16px; background: #f4f5f7; color: #20242a; font: 16px/1.5 Arial, sans-serif; }
+    main { max-width: 620px; margin: auto; padding: 28px; background: white; border-radius: 12px; box-shadow: 0 5px 24px #00000012; }
+    h1 { margin-top: 0; }
+    label, fieldset { display: block; margin: 15px 0; }
+    input:not([type=radio]):not([type=checkbox]), select { display: block; width: 100%; margin-top: 6px; padding: 10px; border: 1px solid #c9ced6; border-radius: 6px; }
+    fieldset label { display: inline-block; margin-right: 18px; }
+    button { padding: 11px 18px; border: 0; border-radius: 6px; background: #234e70; color: white; cursor: pointer; }
+    #registration-form { display: none; }
+    #success-message, #error-message { display: none; margin-top: 18px; padding: 12px; border-radius: 6px; }
+    #success-message { background: #e4f6e9; color: #145b2b; }
+    #error-message { background: #fde8e7; color: #8c1d18; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Course Registration</h1>
+  <p>Local test registration page for Playwright automation.</p>
+  <button id="open-registration" type="button">Go to registration form</button>
+
+  <form id="registration-form">
+    <label for="name">Full name
+      <input id="name" name="name" type="text" required>
+    </label>
+    <label for="email">Email address
+      <input id="email" name="email" type="email" required>
+    </label>
+    <fieldset>
+      <legend>Gender</legend>
+      <label><input type="radio" name="gender" value="Female" required> Female</label>
+      <label><input type="radio" name="gender" value="Male"> Male</label>
+      <label><input type="radio" name="gender" value="Other"> Other</label>
+    </fieldset>
+    <label for="course">Course
+      <select id="course" name="course" required>
+        <option value="">Choose a course</option>
+        <option value="Python">Python</option>
+        <option value="Java">Java</option>
+        <option value="Web Development">Web Development</option>
+      </select>
+    </label>
+    <label for="date_of_birth">Date of birth
+      <input id="date_of_birth" name="date_of_birth" type="date" required>
+    </label>
+    <label><input id="agree_terms" name="agree_terms" type="checkbox"> I agree to the terms and conditions</label>
+    <label for="document">Upload resume (PDF)
+      <input id="document" name="document" type="file" accept=".pdf,application/pdf" required>
+    </label>
+    <button id="submit-button" type="submit">Submit registration</button>
+  </form>
+
+  <div id="success-message" role="status">Registration submitted successfully!</div>
+  <div id="error-message" role="alert"></div>
+</main>
+<script>
+  const form = document.querySelector('#registration-form');
+  document.querySelector('#open-registration').addEventListener('click', () => {
+    form.style.display = 'block';
+    document.querySelector('#open-registration').style.display = 'none';
+  });
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const error = document.querySelector('#error-message');
+    const success = document.querySelector('#success-message');
+    error.style.display = 'none';
+    success.style.display = 'none';
+
+    if (!document.querySelector('#agree_terms').checked) {
+      error.textContent = 'Please agree to the terms and conditions.';
+      error.style.display = 'block';
+      return;
+    }
+    // Deterministic failure fixture for testing the failure/reporting path.
+    if (document.querySelector('#email').value.endsWith('@fail.test')) {
+      error.textContent = 'Registration rejected by the local test server.';
+      error.style.display = 'block';
+      return;
+    }
+    success.style.display = 'block';
+  });
+</script>
+</body>
+</html>
