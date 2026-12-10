@@ -1,0 +1,56 @@
+[
+  {
+    "test_id": "TC001",
+    "name": "Anu Raj",
+    "email": "anu@example.com",
+    "password": "Secure123",
+    "confirm_password": "Secure123",
+    "phone": "9876543210",
+    "expected": "PASS"
+  },
+  {
+    "test_id": "TC002",
+    "name": "",
+    "email": "",
+    "password": "",
+    "confirm_password": "",
+    "phone": "",
+    "expected": "FAIL_VALIDATION"
+  },
+  {
+    "test_id": "TC003",
+    "name": "Arun",
+    "email": "invalid-email",
+    "password": "Secure123",
+    "confirm_password": "Secure123",
+    "phone": "9876543210",
+    "expected": "FAIL_VALIDATION"
+  },
+  {
+    "test_id": "TC004",
+    "name": "Meera",
+    "email": "meera@example.com",
+    "password": "weak",
+    "confirm_password": "weak",
+    "phone": "9876543210",
+    "expected": "FAIL_VALIDATION"
+  },
+  {
+    "test_id": "TC005",
+    "name": "Ravi",
+    "email": "ravi@example.com",
+    "password": "Secure123",
+    "confirm_password": "Secure123",
+    "phone": "98AB543210",
+    "expected": "FAIL_VALIDATION"
+  },
+  {
+    "test_id": "TC006",
+    "name": "Sara",
+    "email": "sara@example.com",
+    "password": "Secure123",
+    "confirm_password": "Different123",
+    "phone": "9876543210",
+    "expected": "FAIL_VALIDATION"
+  }
+]
