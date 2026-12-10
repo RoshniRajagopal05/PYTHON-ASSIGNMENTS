@@ -1,0 +1,3 @@
+record_id,name,email,gender,course,date_of_birth,agree_terms,document
+REG001,Anu Raj,anu@example.com,Female,Python,2002-05-12,true,fixtures/sample_resume.pdf
+REG002,Arun Kumar,arun@example.com,Male,Java,2001-08-20,true,fixtures/sample_resume.pdf

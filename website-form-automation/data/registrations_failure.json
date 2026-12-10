@@ -1,0 +1,22 @@
+[
+  {
+    "record_id": "REG003",
+    "name": "Test Failure",
+    "email": "reject@fail.test",
+    "gender": "Other",
+    "course": "Python",
+    "date_of_birth": "2000-01-15",
+    "agree_terms": true,
+    "document": "fixtures/sample_resume.pdf"
+  },
+  {
+    "record_id": "REG004",
+    "name": "Terms Not Accepted",
+    "email": "terms@example.com",
+    "gender": "Female",
+    "course": "Java",
+    "date_of_birth": "2000-02-20",
+    "agree_terms": false,
+    "document": "fixtures/sample_resume.pdf"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "record_id": "REG001",
+    "name": "Anu Raj",
+    "email": "anu@example.com",
+    "gender": "Female",
+    "course": "Python",
+    "date_of_birth": "2002-05-12",
+    "agree_terms": true,
+    "document": "fixtures/sample_resume.pdf"
+  },
+  {
+    "record_id": "REG002",
+    "name": "Arun Kumar",
+    "email": "arun@example.com",
+    "gender": "Male",
+    "course": "Java",
+    "date_of_birth": "2001-08-20",
+    "agree_terms": true,
+    "document": "fixtures/sample_resume.pdf"
+  }
+]
