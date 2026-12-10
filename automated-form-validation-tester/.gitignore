@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated test outputs (keep folder structure)
+reports/*.csv
+reports/*.html
+reports/screenshots/*.png
+!reports/screenshots/.gitkeep
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
