@@ -1,4 +1,4 @@
 url,filename
-http://127.0.0.1:8000/files/sample.pdf,annual_report.pdf
-http://127.0.0.1:8000/files/sample.csv,research_data.csv
-http://127.0.0.1:8000/files/sample.txt,project_notes.txt
+http://127.0.0.1:8000/sample.pdf,annual_report.pdf
+http://127.0.0.1:8000/sample.csv,research_data.csv
+http://127.0.0.1:8000/sample.txt,project_notes.txt
