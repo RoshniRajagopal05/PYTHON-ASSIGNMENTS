@@ -1,0 +1,29 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Downloaded files
+Downloads/*
+!Downloads/.gitkeep
+
+# Generated reports
+reports/*
+!reports/.gitkeep
+
+# Temporary downloads
+*.part
+
+# IDE
+.vscode/
+
+# Environment variables
+.env
+
+# Test cache
+.pytest_cache/
+.coverage
