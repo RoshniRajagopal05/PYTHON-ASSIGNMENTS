@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - Report Portal</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <header>
+
+            <h1 data-testid="dashboard-title">
+                Welcome to Dashboard
+            </h1>
+
+            <form method="POST" action="/logout">
+
+                <button type="submit"
+                        data-testid="logout-button">
+                    Logout
+                </button>
+
+            </form>
+
+        </header>
+
+        <h2>Available Reports</h2>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Report ID</th>
+                    <th>Title</th>
+                    <th>Department</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody data-testid="reports-table">
+
+                {% for report in reports %}
+
+                <tr data-testid="report-row">
+
+                    <td data-field="report_id">
+                        {{ report.report_id }}
+                    </td>
+
+                    <td data-field="title">
+                        {{ report.title }}
+                    </td>
+
+                    <td data-field="department">
+                        {{ report.department }}
+                    </td>
+
+                    <td data-field="status">
+                        {{ report.status }}
+                    </td>
+
+                </tr>
+
+                {% endfor %}
+
+            </tbody>
+
+        </table>
+
+        <p data-testid="report-count">
+            Total Reports: {{ reports|length }}
+        </p>
+
+    </div>
+
+</body>
+</html>

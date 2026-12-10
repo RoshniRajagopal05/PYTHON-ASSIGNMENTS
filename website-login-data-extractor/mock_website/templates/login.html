@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login - Report Portal</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Report Management Portal</h1>
+
+        <h2>Login</h2>
+
+        {% if error %}
+            <p class="error" data-testid="login-error">
+                {{ error }}
+            </p>
+        {% endif %}
+
+        <form method="POST" action="/login">
+
+            <label>Username</label>
+
+            <input
+                type="text"
+                name="username"
+                data-testid="username"
+                placeholder="Enter username"
+                required
+            >
+
+            <label>Password</label>
+
+            <input
+                type="password"
+                name="password"
+                data-testid="password"
+                placeholder="Enter password"
+                required
+            >
+
+            <button
+                type="submit"
+                data-testid="login-button">
+                Login
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

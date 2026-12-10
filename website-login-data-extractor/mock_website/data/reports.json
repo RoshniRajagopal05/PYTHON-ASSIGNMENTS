@@ -1,0 +1,20 @@
+[
+    {
+        "report_id": "R001",
+        "title": "Monthly Sales Report",
+        "department": "Sales",
+        "status": "Completed"
+    },
+    {
+        "report_id": "R002",
+        "title": "Employee Attendance",
+        "department": "HR",
+        "status": "Pending"
+    },
+    {
+        "report_id": "R003",
+        "title": "Financial Summary",
+        "department": "Finance",
+        "status": "Completed"
+    }
+]
