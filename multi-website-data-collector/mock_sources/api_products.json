@@ -1,0 +1,16 @@
+{
+  "products": [
+    {
+      "product_name": " wireless headphones ",
+      "brand": "SoundMax",
+      "price": "₹2,199",
+      "product_url": "https://example.com/headphones"
+    },
+    {
+      "product_name": "USB-C Hub",
+      "brand": "ConnectPro",
+      "price": "₹1,499",
+      "product_url": "https://example.com/usb-hub"
+    }
+  ]
+}

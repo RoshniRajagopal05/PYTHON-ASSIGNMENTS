@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dynamic Product Source</title>
+</head>
+<body>
+    <h1>JavaScript-rendered Technology Products</h1>
+    <main id="products"><p>Loading products...</p></main>
+    <script>
+        // Simulate a JavaScript-rendered product listing.
+        const products = [
+            {
+                name: "Wireless Headphones",
+                brand: "SoundMax",
+                price: "₹2,099",
+                url: "https://example.net/headphones"
+            },
+            {
+                name: "Mechanical Keyboard",
+                brand: "KeyPro",
+                price: "₹3,499",
+                url: "https://example.net/keyboard"
+            }
+        ];
+
+        setTimeout(() => {
+            document.querySelector("#products").innerHTML = products.map(product => `
+                <article class="product-card">
+                    <h2 class="product-name">${product.name}</h2>
+                    <p class="brand">${product.brand}</p>
+                    <p class="price">${product.price}</p>
+                    <a class="product-link" href="${product.url}">View product</a>
+                </article>
+            `).join("");
+        }, 300);
+    </script>
+</body>
+</html>
